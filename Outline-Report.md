@@ -7,7 +7,7 @@
 While I would like for this application to be fairly advanced in what it searches, including being able to pinpoint restaurants, grocery stores, and fresh markets near the user using a GPS system, I do not currently have the technological know-how to make this happen. For that reason, this application will suggest different foods and where one might be able to find them. For example, if the application determines the user wants a burger, it will suggest buying the ingredients for that meal from a nearby fresh market, grocery store, or suggest going to a fast-food restaurant such as McDonald's, which can be found in most locations.
 
 **III.	Problem Addressing**
- 
+
 The problem this application aims to address is that many people cannot decide what they want to eat. Maybe they wish to try something new, or they are simply just unable to pick between the options they have available to them. This application will help with that by obtaining a list of options that would help the user pick what they wanted to eat.
 
 **IV.	Platform**
